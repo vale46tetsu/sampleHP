@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>株式会社 Sample HP | ホーム</title>
+  <meta name="description" content="株式会社 Sample HP のポートフォリオ用サンプルサイト" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="ホームへ">株式会社 Sample HP</a>
+      <button class="hamburger" id="hamburger" aria-label="メニュー" aria-expanded="false" aria-controls="global-nav"><span></span><span></span><span></span></button>
+      <nav id="global-nav" class="global-nav" role="navigation">
+        <ul>
+          <li><a href="index.html" class="nav-link">ホーム</a></li>
+          <li><a href="about.html" class="nav-link">会社概要</a></li>
+          <li><a href="services.html" class="nav-link">業務内容</a></li>
+          <li><a href="news.html" class="nav-link">お知らせ</a></li>
+          <li><a href="privacy.html" class="nav-link">個人情報保護方針</a></li>
+          <li><a href="careers.html" class="nav-link">採用情報</a></li>
+          <li><a href="contact.html" class="nav-link">お問い合わせ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main" role="main">
+    <!-- ============ HERO（フェードスライダー） ============ -->
+    <section aria-labelledby="home-title" class="section">
+      <h1 id="home-title" class="sr-only">ホーム</h1>
+      <div class="hero" id="hero-slider" aria-label="メインイメージスライダー">
+        <!-- ▼ 差し替え：assets/images/hero1.jpg, hero2.jpg, hero3.jpg（推奨 1920×1080） -->
+        <img src="assets/images/hero1.jpg" alt="企業イメージ1（差し替え可）" class="hero-slide is-active">
+        <img src="assets/images/hero2.jpg" alt="企業イメージ2（差し替え可）" class="hero-slide">
+        <img src="assets/images/hero3.jpg" alt="企業イメージ3（差し替え可）" class="hero-slide">
+        <div class="hero-catch">
+          <p class="sub">Creating Value, Moving Forward</p>
+          <h2>未来を動かす、確かな技術と提案力</h2>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="services.html">業務内容を見る</a>
+            <a class="btn btn-outline" href="careers.html">採用情報を見る</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ お知らせ（最新6件） ============ -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h3 class="section-title">お知らせ</h3>
+          <a class="link-more" href="news.html" aria-label="お知らせ一覧へ">一覧へ</a>
+        </div>
+        <ul id="news-list-home" class="news-list" aria-live="polite"></ul>
+      </div>
+    </section>
+
+    <!-- ============ 業務内容 / 採用情報カード ============ -->
+    <section class="section section-cards">
+      <div class="container cards-grid">
+        <article class="card">
+          <!-- ▼ 差し替え：assets/images/card-services.jpg（1200×800推奨） -->
+          <img src="assets/images/card-services.jpg" alt="業務内容（差し替え可）">
+          <div class="card-body">
+            <h4>業務内容</h4>
+            <p>システム導入から運用まで、ワンストップで支援します。</p>
+            <a class="btn btn-ghost" href="services.html">詳しく見る</a>
+          </div>
+        </article>
+        <article class="card">
+          <!-- ▼ 差し替え：assets/images/card-careers.jpg（1200×800推奨） -->
+          <img src="assets/images/card-careers.jpg" alt="採用情報（差し替え可）">
+          <div class="card-body">
+            <h4>採用情報</h4>
+            <p>共に挑戦する仲間を募集しています。新卒・中途ともに歓迎。</p>
+            <a class="btn btn-ghost" href="careers.html">詳しく見る</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <small>© 2025 株式会社 Sample HP</small>
+      <small>※このホームページはポートフォリオ用のサンプルです。記載内容はすべて架空です。</small>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

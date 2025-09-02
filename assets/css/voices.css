@@ -1,0 +1,26 @@
+/* ===== Hero ===== */
+.hero-voice-wrap{ display:grid; grid-template-columns: 1.1fr .9fr; gap: 18px; align-items:center; }
+.hero-voice-role{ color: var(--muted); margin: 0 0 4px; }
+.hero-voice-fig img{ border-radius: 16px; box-shadow: var(--shadow); aspect-ratio: 3/2; object-fit: cover; }
+@media (max-width: 920px){ .hero-voice-wrap{ grid-template-columns: 1fr; } }
+
+/* ===== 1日の流れ（表） ===== */
+.day-schedule thead th{ background: rgba(255,255,255,.04); }
+.day-schedule th[scope="row"]{ width: 96px; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+/* ===== 記事本文 ===== */
+.interview{ max-width: 920px; }
+.interview .lead{ font-size: 1.05rem; }
+.interview h3{ margin-top: 28px; }
+
+.interview-fig{ margin: 14px 0; }
+.interview-fig img{ width: 100%; border-radius: 14px; box-shadow: var(--shadow); }
+.interview-fig figcaption{ color: var(--muted); font-size: .92rem; margin-top: 6px; }
+
+/* 右回り込み（任意） */
+.float-right{ float: right; width: min(44%, 420px); margin-left: 14px; }
+@media (max-width: 880px){ .float-right{ float:none; width: 100%; margin-left: 0; } }
+
+/* ===== 読了率バー（任意の小さな演出） ===== */
+#read-progress{ position: fixed; top: 64px; left: 0; height: 3px; width: 0%; background: linear-gradient(90deg,var(--primary),var(--accent)); z-index: 60; }
+@media (max-width: 880px){ #read-progress{ top: 64px; } }

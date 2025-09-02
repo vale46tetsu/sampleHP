@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>株式会社 Sample HP | 中途採用</title>
+  <meta name="description" content="株式会社 Sample HP の中途採用ページ（サンプル）" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="stylesheet" href="assets/css/mid.css" />
+</head>
+<body>
+  <!-- ====== Header共通 ====== -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">株式会社 Sample HP</a>
+      <button class="hamburger" id="hamburger" aria-label="メニュー" aria-expanded="false" aria-controls="global-nav"><span></span><span></span><span></span></button>
+      <nav id="global-nav" class="global-nav" role="navigation">
+        <ul>
+          <li><a href="index.html" class="nav-link">ホーム</a></li>
+          <li><a href="about.html" class="nav-link">会社概要</a></li>
+          <li><a href="services.html" class="nav-link">業務内容</a></li>
+          <li><a href="news.html" class="nav-link">お知らせ</a></li>
+          <li><a href="privacy.html" class="nav-link">個人情報保護方針</a></li>
+          <li><a href="careers.html" class="nav-link">採用情報</a></li>
+          <li><a href="contact.html" class="nav-link">お問い合わせ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main" role="main">
+    <section class="section" aria-labelledby="mid-title">
+      <div class="container">
+        <h1 id="mid-title" class="section-title">中途採用</h1>
+        <p class="section-lead">即戦力として共に挑戦する仲間を募集しています。（サンプル）カードをクリックすると詳細が開きます。</p>
+
+        <!-- ====== 6職種のカード ====== -->
+        <div class="roles-grid">
+          <article class="role-card" data-role="inside-sales">
+            <!-- ▼ 差し替え：assets/images/mid-inside-sales.jpg -->
+            <img src="assets/images/mid-inside-sales.jpg" alt="インサイドセールス（サンプル画像）">
+            <div class="role-body">
+              <h3>インサイドセールス</h3>
+              <p>マーケと連携し、商談創出を最大化。</p>
+              <button class="btn btn-ghost role-more" data-open="inside-sales">詳細を見る</button>
+            </div>
+          </article>
+
+          <article class="role-card" data-role="field-sales">
+            <!-- ▼ 差し替え：assets/images/mid-field-sales.jpg -->
+            <img src="assets/images/mid-field-sales.jpg" alt="フィールドセールス（サンプル画像）">
+            <div class="role-body">
+              <h3>フィールドセールス</h3>
+              <p>課題深掘り〜提案〜クロージング。</p>
+              <button class="btn btn-ghost role-more" data-open="field-sales">詳細を見る</button>
+            </div>
+          </article>
+
+          <article class="role-card" data-role="sales-manager">
+            <!-- ▼ 差し替え：assets/images/mid-sales-manager.jpg -->
+            <img src="assets/images/mid-sales-manager.jpg" alt="セールスマネージャー（サンプル画像）">
+            <div class="role-body">
+              <h3>セールスマネージャー</h3>
+              <p>チームの戦略設計と育成・KPI管理。</p>
+              <button class="btn btn-ghost role-more" data-open="sales-manager">詳細を見る</button>
+            </div>
+          </article>
+
+          <article class="role-card" data-role="dev-engineer">
+            <!-- ▼ 差し替え：assets/images/mid-dev-engineer.jpg -->
+            <img src="assets/images/mid-dev-engineer.jpg" alt="開発エンジニア（サンプル画像）">
+            <div class="role-body">
+              <h3>開発エンジニア</h3>
+              <p>要件定義〜実装〜運用を一気通貫。</p>
+              <button class="btn btn-ghost role-more" data-open="dev-engineer">詳細を見る</button>
+            </div>
+          </article>
+
+          <article class="role-card" data-role="inhouse-engineer">
+            <!-- ▼ 差し替え：assets/images/mid-inhouse-engineer.jpg -->
+            <img src="assets/images/mid-inhouse-engineer.jpg" alt="社内エンジニア（サンプル画像）">
+            <div class="role-body">
+              <h3>社内エンジニア</h3>
+              <p>社内システム改善と運用効率化。</p>
+              <button class="btn btn-ghost role-more" data-open="inhouse-engineer">詳細を見る</button>
+            </div>
+          </article>
+
+          <article class="role-card" data-role="infra-engineer">
+            <!-- ▼ 差し替え：assets/images/mid-infra-engineer.jpg -->
+            <img src="assets/images/mid-infra-engineer.jpg" alt="インフラエンジニア（サンプル画像）">
+            <div class="role-body">
+              <h3>インフラエンジニア</h3>
+              <p>クラウド/ネットワーク/セキュリティ。</p>
+              <button class="btn btn-ghost role-more" data-open="infra-engineer">詳細を見る</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====== モーダル（1つだけ置き、JSで中身を差し替え） ====== -->
+  <div id="role-modal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-desc">
+      <button class="modal-close" aria-label="閉じる" data-close>×</button>
+      <div class="modal-content">
+        <header class="modal-header">
+          <h3 id="modal-title"></h3>
+        </header>
+        <div id="modal-desc" class="modal-body"></div>
+        <footer class="modal-footer">
+          <a class="btn btn-primary" href="#" aria-disabled="true">エントリー（準備中）</a>
+        </footer>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <small>© 2025 株式会社 Sample HP</small>
+      <small>※このホームページはポートフォリオ用のサンプルです。記載内容はすべて架空です。</small>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/mid.js" defer></script>
+</body>
+</html>

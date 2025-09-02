@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>株式会社 Sample HP | 新卒採用</title>
+  <meta name="description" content="株式会社 Sample HP の新卒採用ページ（サンプル）" />
+  <!-- 手書き風フォント（Caveat）＋本文フォント読み込み -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="stylesheet" href="assets/css/newgrad.css" />
+</head>
+<body>
+  <!-- ====== Header共通 ====== -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">株式会社 Sample HP</a>
+      <button class="hamburger" id="hamburger" aria-label="メニュー" aria-expanded="false" aria-controls="global-nav"><span></span><span></span><span></span></button>
+      <nav id="global-nav" class="global-nav" role="navigation">
+        <ul>
+          <li><a href="index.html" class="nav-link">ホーム</a></li>
+          <li><a href="about.html" class="nav-link">会社概要</a></li>
+          <li><a href="services.html" class="nav-link">業務内容</a></li>
+          <li><a href="news.html" class="nav-link">お知らせ</a></li>
+          <li><a href="privacy.html" class="nav-link">個人情報保護方針</a></li>
+          <li><a href="careers.html" class="nav-link">採用情報</a></li>
+          <li><a href="contact.html" class="nav-link">お問い合わせ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main" role="main">
+    <!-- =========================================================
+         1) ミッション＆目指す姿（斜め手書き → 赤下線 → 本文フェードイン）
+       ========================================================= -->
+    <section class="section mission-section" aria-labelledby="mission-title">
+      <div class="container">
+        <h1 id="mission-title" class="sr-only">ミッションと目指す姿</h1>
+
+        <div class="mission-stage">
+          <!-- 斜めの手書きミッション（テキストは自由に変更可） -->
+          <div class="mission-script" aria-hidden="true">
+            <span class="script-text">Build What Matters.</span>
+          </div>
+          <!-- 赤い下線（手書き風ベジェ） -->
+          <svg class="mission-underline" viewBox="0 0 1200 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path pathLength="100" d="M40 80 C 260 120, 480 20, 720 70 S 1080 110, 1160 60" />
+          </svg>
+
+          <!-- 本文（演出後に浮かび上がる） -->
+          <div class="mission-body">
+            <p class="section-lead">私たちは、社会やビジネスにとって「本当に価値のあること」を素早く形にし、次の常識をつくります。<br>挑戦・スピード・誠実さを大切に、プロダクトと体験の両面から未来を前進させます。（サンプル）</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         2) 働き方（画像＋テキスト）
+       ========================================================= -->
+    <section class="section" aria-labelledby="workstyle-title">
+      <div class="container">
+        <h2 id="workstyle-title" class="section-title">働き方</h2>
+        <div class="workstyle-grid">
+          <article class="workstyle-card">
+            <!-- ▼ 差し替え：assets/images/newgrad-remote.jpg（推奨 1400×900 / 明るめ） -->
+            <img src="assets/images/newgrad-remote.jpg" alt="リモートワークのイメージ（サンプル）">
+            <div class="workstyle-body">
+              <h3>リモート</h3>
+              <p>集中を高める環境で開発を推進。オンラインでのチーム開発・朝会・1on1を実施。（サンプル）</p>
+            </div>
+          </article>
+          <article class="workstyle-card">
+            <!-- ▼ 差し替え：assets/images/newgrad-office.jpg（推奨 1400×900 / 明るめ） -->
+            <img src="assets/images/newgrad-office.jpg" alt="出社でのコラボレーション（サンプル）">
+            <div class="workstyle-body">
+              <h3>出社</h3>
+              <p>ペアワークやレビューを密に行い、スピーディに意思決定。最新機材と検証環境を提供。（サンプル）</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3) 募集要項
+       ========================================================= -->
+    <section class="section" aria-labelledby="job-title">
+      <div class="container">
+        <h2 id="job-title" class="section-title">募集要項</h2>
+        <table class="table">
+          <tbody>
+            <tr><th>募集職種</th><td>エンジニア職／セールス職（サンプル）</td></tr>
+            <tr><th>応募資格</th><td>2026年3月卒業見込み、または既卒（サンプル）</td></tr>
+            <tr><th>勤務地</th><td>東京都内（ハイブリッド勤務）（サンプル）</td></tr>
+            <tr><th>勤務時間</th><td>9:00〜18:00（フレックス応相談）（サンプル）</td></tr>
+            <tr><th>給与</th><td>月給〇〇円〜（サンプル）</td></tr>
+            <tr><th>休日休暇</th><td>完全週休2日制（土日）、祝日、年末年始、特別休暇（サンプル）</td></tr>
+            <tr><th>福利厚生</th><td>各種保険、在宅手当、学習支援、資格補助、書籍購入補助（サンプル）</td></tr>
+          </tbody>
+        </table>
+        <div class="form-actions" style="margin-top: 18px;">
+          <a class="btn btn-primary" href="#" aria-disabled="true">エントリー（準備中）</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4) 面接フロー
+       ========================================================= -->
+    <section class="section" aria-labelledby="flow-title">
+      <div class="container">
+        <h2 id="flow-title" class="section-title">面接フロー</h2>
+        <ol class="flow-steps">
+          <li>エントリー（フォーム送信）</li>
+          <li>書類選考</li>
+          <li>一次面接（オンライン）</li>
+          <li>最終面接（対面）</li>
+          <li>内定</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <small>© 2025 株式会社 Sample HP</small>
+      <small>※このホームページはポートフォリオ用のサンプルです。記載内容はすべて架空です。</small>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

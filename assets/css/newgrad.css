@@ -1,0 +1,60 @@
+/* =========================================================
+   新卒採用：手書きミッション演出
+   - 斜めに配置された手書き英字を左→右へ“書き出し”
+   - 直後に赤い手書き下線がスッと描かれる
+   - その後、本文がフェードイン
+   ========================================================= */
+:root { --underline: #ff3b30; }
+
+.mission-section { padding-top: 36px; padding-bottom: 36px; }
+.mission-stage { display: grid; justify-items: center; gap: 18px; }
+
+/* 斜め手書きテキスト */
+.mission-script { transform: rotate(-6deg); }
+.mission-script .script-text{
+  display: inline-block;
+  font-family: 'Caveat', cursive;
+  font-weight: 700;
+  font-size: clamp(40px, 9vw, 112px);
+  letter-spacing: .02em;
+  /* 左→右に徐々に“露出”させて書いている風に */
+  clip-path: inset(0 100% 0 0);
+  animation: revealText 1.1s ease-out .2s forwards;
+  filter: drop-shadow(0 6px 16px rgba(0,0,0,.25));
+}
+
+/* 赤い下線（SVG） */
+.mission-underline { width: clamp(320px, 72vw, 1100px); height: 84px; transform: rotate(-6deg) translateY(-10px); }
+.mission-underline path{ stroke: var(--underline); stroke-width: 8; fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 100; stroke-dashoffset: 100; animation: draw 0.9s ease 1.35s forwards; filter: drop-shadow(0 4px 10px rgba(255,59,48,.25)); }
+
+/* 本文フェードイン */
+.mission-body { opacity: 0; max-width: 900px; text-align: center; }
+.mission-body .section-lead{ margin-top: 6px; }
+.mission-body { animation: fadeIn .7s ease 2.3s forwards; }
+
+/* 働き方カード */
+.workstyle-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+.workstyle-card { background: var(--surface); border: 1px solid rgba(255,255,255,.06); border-radius: 16px; overflow: hidden; box-shadow: var(--shadow); transition: transform .18s ease, box-shadow .24s ease; }
+.workstyle-card:hover{ transform: translateY(-2px); box-shadow: 0 14px 36px rgba(0,0,0,.32); }
+.workstyle-card img{ width: 100%; aspect-ratio: 3/2; object-fit: cover; filter: saturate(1.06) contrast(1.02); }
+.workstyle-body{ padding: 16px; display: grid; gap: 6px; }
+.workstyle-body h3{ margin: 0; }
+
+@media (max-width: 860px){ .workstyle-grid { grid-template-columns: 1fr; } }
+
+/* 面接フロー */
+.flow-steps { counter-reset: step; list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.flow-steps li{ counter-increment: step; background: var(--surface); border: 1px solid rgba(255,255,255,.06); border-radius: 12px; padding: 12px 14px 12px 46px; position: relative; }
+.flow-steps li::before{ content: counter(step); position: absolute; left: 12px; top: 10px; width: 24px; height: 24px; border-radius: 999px; background: linear-gradient(90deg, var(--primary), var(--accent)); color:#081018; font-weight: 700; display: grid; place-items: center; }
+
+/* キーフレーム */
+@keyframes revealText{ to { clip-path: inset(0 0 0 0); } }
+@keyframes draw{ to { stroke-dashoffset: 0; } }
+@keyframes fadeIn{ from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+
+/* 低モーション環境に配慮 */
+@media (prefers-reduced-motion: reduce){
+  .mission-script .script-text { animation: none; clip-path: none; }
+  .mission-underline path { animation: none; stroke-dashoffset: 0; }
+  .mission-body { animation: none; opacity: 1; }
+}
